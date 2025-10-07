@@ -5,19 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- add favicon -->
-    <link rel="apple-touch-icon" sizes="57x57" href="./assets/favicon/apple-icon-57x57.png">
-    <link rel="apple-touch-icon" sizes="60x60" href="./assets/favicon/apple-icon-60x60.png">
-    <link rel="apple-touch-icon" sizes="72x72" href="./assets/favicon/apple-icon-72x72.png">
-    <link rel="apple-touch-icon" sizes="76x76" href="./assets/favicon/apple-icon-76x76.png">
-    <link rel="apple-touch-icon" sizes="114x114" href="./assets/favicon/apple-icon-114x114.png">
-    <link rel="apple-touch-icon" sizes="120x120" href="./assets/favicon/apple-icon-120x120.png">
-    <link rel="apple-touch-icon" sizes="144x144" href="./assets/favicon/apple-icon-144x144.png">
-    <link rel="apple-touch-icon" sizes="152x152" href="./assets/favicon/apple-icon-152x152.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-icon-180x180.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="./assets/favicon/android-icon-192x192.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="96x96" href="./assets/favicon/favicon-96x96.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png">
+    <link rel="apple-touch-icon" href="./assets/img/logo.svg">
+    <link rel="icon" type="image/svg+xml" href="./assets/img/logo.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/img/logo.svg">
+    <link rel="icon" type="image/png" sizes="96x96" href="./assets/img/logo.svg">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/img/logo.svg">
     <link rel="manifest" href="./assets/favicon/manifest.json">
     <meta name="msapplication-TileColor" content="#ffffff">
     <meta name="msapplication-TileImage" content="./assets/favicon/ms-icon-144x144.png">
@@ -28,11 +20,27 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Sora:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'deep-blue': '#1a237e',
+                        'gold-accent': '#FFD700',
+                        'orange-accent': '#FFA726',
+                        'cream': '#f5f5dc'
+                    }
+                }
+            }
+        }
+    </script>
     <!-- reset css -->
     <link rel="stylesheet" href="./assets/css/reset.css">
     <!-- style css -->
     <link rel="stylesheet" href="./assets/css/style.css">
-    <title>shine smile</title>
+    <title>Bánh Trung Thu Truyền Thống - Mooncake Delights</title>
 </head>
 
 <body>
@@ -41,28 +49,28 @@
         <div class="container">
             <div class="header-top">
                 <!-- logo -->
-                <a href="./"><img src="./assets/img/logo.svg" alt="shine smile" class="logo"></a>
+                <a href="./"><img src="./assets/img/logo.svg" alt="Mooncake Delights" class="logo"></a>
                 <!-- nav -->
                 <nav class="navbar">
                     <ul class="navbar__list">
                         <li class="navbar__item">
-                            <a href="#!" class="navbar__link navbar__link--active">Home</a>
+                            <a href="#!" class="navbar__link navbar__link--active">Trang chủ</a>
                         </li>
                         <li class="navbar__item">
-                            <a href="#!" class="navbar__link">Services</a>
+                            <a href="#!" class="navbar__link">Sản phẩm</a>
                         </li>
                         <li class="navbar__item">
-                            <a href="#!" class="navbar__link">About</a>
+                            <a href="#!" class="navbar__link">Giới thiệu</a>
                         </li>
                         <li class="navbar__item">
-                            <a href="#!" class="navbar__link">Doctors</a>
+                            <a href="#!" class="navbar__link">Đặt hàng</a>
                         </li>
                     </ul>
                 </nav>
                 <!-- cta action -->
                 <div class="header__action">
-                    <a href="#!" class="header__action--login">Log In</a>
-                    <a href="#!" class="btn header__action--signup">Sign Up</a>
+                    <a href="#!" class="header__action--login">Đăng nhập</a>
+                    <a href="#!" class="btn header__action--signup">Đặt hàng ngay</a>
                 </div>
 
             </div>
@@ -71,21 +79,20 @@
             <section class="hero">
                 <!-- hero left -->
                 <section class="hero__content">
-                    <h1 class="hero__heading">Exceptional dental care for all ages.</h1>
-                    <p class="hero__desc">Exceptional dental care for all ages. Your great smile begins with a great
-                        dentist.</p>
+                    <h1 class="hero__heading">Bánh Trung Thu Truyền Thống Thơm Ngon</h1>
+                    <p class="hero__desc">Khám phá hương vị đậm đà của bánh trung thu truyền thống, được làm thủ công với nguyên liệu tươi ngon nhất. Món quà ý nghĩa cho mùa đoàn viên.</p>
                     <div class="hero__row">
-                        <a href="#!" class="btn">Book Online</a>
-                        <span class="hero__phone">or call (123) 456-7890</span>
+                        <a href="#!" class="btn">Đặt hàng ngay</a>
+                        <span class="hero__phone">hoặc gọi (0123) 456-789</span>
                     </div>
                 </section>
 
                 <!-- hero right -->
                 <div class="hero__media">
                     <figure class="hero__images">
-                        <img src="./assets/img/hero-1.jpg" alt="Exceptional dental care for all ages."
+                        <img src="./assets/img/image.png" alt="Bộ sưu tập bánh trung thu đa dạng"
                             class="hero__img hero__img-large">
-                        <img src="./assets/img/hero-2.jpg" alt="Exceptional dental care for all ages."
+                        <img src="./assets/img/image copy.png" alt="Bộ trà và bánh trung thu truyền thống"
                             class="hero__img hero__img-small">
                     </figure>
                 </div>
@@ -98,55 +105,44 @@
         <!-- our service -->
         <section class="service">
             <div class="container">
-                <h2 class="service__heading section-heading">Our services</h2>
-                <p class="service__desc section-desc">Exceptional dental care for all ages. Your great smile begins with
-                    a great dentist.</p>
+                <h2 class="service__heading section-heading">Sản phẩm bánh trung thu</h2>
+                <p class="service__desc section-desc">Khám phá bộ sưu tập bánh trung thu đa dạng với hương vị truyền thống và hiện đại. Mỗi chiếc bánh được làm thủ công với tình yêu và sự tận tâm.</p>
 
 
                 <div class="service__row">
                     <!-- service left -->
                     <figure>
-                        <img src="./assets/img/hero-1.jpg" alt="Our services" class="service__img">
+                        <img src="./assets/img/image.png" alt="Bộ sưu tập bánh trung thu đa dạng" class="service__img">
                     </figure>
                     <!-- service right -->
                     <div class="service__list">
                         <!-- item 1 -->
                         <section class="service-item">
                             <div class="service-item__icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="24" viewBox="0 0 22 24"
-                                    fill="none">
-                                    <path
-                                        d="M20.3598 2.63964C17.9506 -0.556131 14.2772 -0.568132 11.2481 1.10682C11.001 1.24657 10.7219 1.31411 10.4406 1.30222C10.1592 1.29033 9.88633 1.19945 9.65105 1.03931C8.49552 0.245717 7.29036 -0.316477 5.13904 0.207462C0.623408 1.3071 0 4.90379 0 8.99816C0.0797353 12.1602 0.500857 15.3032 1.25551 18.3683C2.11836 22.0168 3.90382 24 5.43354 24C6.96326 24 7.00963 22.2204 7.00963 20.8016C7.00963 19.2009 7.39505 14.8009 10.8642 14.8009C13.5317 14.8009 14.3333 18.4013 14.3333 20.8016C14.3329 23.095 15.1722 24 16.6628 24C19.5267 24 20.9796 15.3938 21.3719 13.1237C21.7642 10.8535 22.9882 6.12569 20.3598 2.63964Z"
-                                        fill="currentColor" />
+                                <svg class="w-6 h-6 text-deep-blue" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
                                 </svg>
                             </div>
                             <div class="service-item__body">
                                 <div class="service-item__heading">
-                                    Oral Surgery
+                                    Bánh Nướng Truyền Thống
                                 </div>
-                                <div class="service-item__desc">Everything you expect and then some. Cleanings,
-                                    fillings,
-                                    and x-rays.</div>
+                                <div class="service-item__desc">Bánh trung thu nướng với nhân đậu xanh, đậu đỏ, thập cẩm truyền thống, được làm theo công thức gia truyền.</div>
                             </div>
                         </section>
 
                         <!-- item 2 -->
                         <section class="service-item">
                             <div class="service-item__icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="24" viewBox="0 0 22 24"
-                                    fill="none">
-                                    <path
-                                        d="M20.3598 2.63964C17.9506 -0.556131 14.2772 -0.568132 11.2481 1.10682C11.001 1.24657 10.7219 1.31411 10.4406 1.30222C10.1592 1.29033 9.88633 1.19945 9.65105 1.03931C8.49552 0.245717 7.29036 -0.316477 5.13904 0.207462C0.623408 1.3071 0 4.90379 0 8.99816C0.0797353 12.1602 0.500857 15.3032 1.25551 18.3683C2.11836 22.0168 3.90382 24 5.43354 24C6.96326 24 7.00963 22.2204 7.00963 20.8016C7.00963 19.2009 7.39505 14.8009 10.8642 14.8009C13.5317 14.8009 14.3333 18.4013 14.3333 20.8016C14.3329 23.095 15.1722 24 16.6628 24C19.5267 24 20.9796 15.3938 21.3719 13.1237C21.7642 10.8535 22.9882 6.12569 20.3598 2.63964Z"
-                                        fill="currentColor" />
+                                <svg class="w-6 h-6 text-deep-blue" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
                                 </svg>
                             </div>
                             <div class="service-item__body">
                                 <div class="service-item__heading">
-                                    Wisdom Teeth Removal
+                                    Bánh Dẻo Hiện Đại
                                 </div>
-                                <div class="service-item__desc">Everything you expect and then some. Cleanings,
-                                    fillings,
-                                    and x-rays.</div>
+                                <div class="service-item__desc">Bánh dẻo với nhân sầu riêng, trà xanh, chocolate, được làm theo công nghệ hiện đại nhưng vẫn giữ hương vị truyền thống.</div>
                             </div>
                         </section>
 
@@ -154,23 +150,18 @@
                         <!-- item 3 -->
                         <section class="service-item">
                             <div class="service-item__icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="24" viewBox="0 0 22 24"
-                                    fill="none">
-                                    <path
-                                        d="M20.3598 2.63964C17.9506 -0.556131 14.2772 -0.568132 11.2481 1.10682C11.001 1.24657 10.7219 1.31411 10.4406 1.30222C10.1592 1.29033 9.88633 1.19945 9.65105 1.03931C8.49552 0.245717 7.29036 -0.316477 5.13904 0.207462C0.623408 1.3071 0 4.90379 0 8.99816C0.0797353 12.1602 0.500857 15.3032 1.25551 18.3683C2.11836 22.0168 3.90382 24 5.43354 24C6.96326 24 7.00963 22.2204 7.00963 20.8016C7.00963 19.2009 7.39505 14.8009 10.8642 14.8009C13.5317 14.8009 14.3333 18.4013 14.3333 20.8016C14.3329 23.095 15.1722 24 16.6628 24C19.5267 24 20.9796 15.3938 21.3719 13.1237C21.7642 10.8535 22.9882 6.12569 20.3598 2.63964Z"
-                                        fill="currentColor" />
+                                <svg class="w-6 h-6 text-deep-blue" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.94-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
                                 </svg>
                             </div>
                             <div class="service-item__body">
                                 <div class="service-item__heading">
-                                    Preventative Dentistry
+                                    Hộp Quà Cao Cấp
                                 </div>
-                                <div class="service-item__desc">Everything you expect and then some. Cleanings,
-                                    fillings,
-                                    and x-rays.</div>
+                                <div class="service-item__desc">Bộ sưu tập bánh trung thu cao cấp được đóng gói trong hộp quà sang trọng, phù hợp làm quà tặng trong dịp Tết Trung Thu.</div>
                             </div>
                         </section>
-                        <a href="#!" class="btn service__btn">All Services</a>
+                        <a href="#!" class="btn service__btn">Xem tất cả sản phẩm</a>
                     </div>
                 </div>
             </div>
@@ -180,37 +171,44 @@
         <!-- work -->
         <section class="work">
             <div class="container">
-                <h2 class="section-heading">How it works</h2>
-                <p class="section-desc work__desc">Exceptional dental care for all ages. Your great smile begins with a
-                    great
-                    dentist.</p>
+                <h2 class="section-heading">Quy trình đặt hàng</h2>
+                <p class="section-desc work__desc">Đặt hàng bánh trung thu của chúng tôi thật đơn giản. Chỉ cần 3 bước để có được những chiếc bánh thơm ngon nhất.</p>
 
                 <div class="work__list">
                     <!-- work item 1 -->
                     <section class="work-item">
-                        <img src="./assets/img/Orion_search.svg" alt="" class="work-item__icon">
-                        <h3 class="work-item__heading">Search doctor</h3>
-                        <p class="work-item__desc">Search a doctor by education, qualifications or experience-contact
-                            for inquiry.</p>
-                        <a href="#!" class="work-item__more">Learn More</a>
+                        <div class="work-item__icon w-16 h-16 bg-gold-accent rounded-full flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-deep-blue" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                            </svg>
+                        </div>
+                        <h3 class="work-item__heading">Chọn sản phẩm</h3>
+                        <p class="work-item__desc">Duyệt qua bộ sưu tập bánh trung thu đa dạng của chúng tôi và chọn loại bánh yêu thích cùng số lượng mong muốn.</p>
+                        <a href="#!" class="work-item__more">Tìm hiểu thêm</a>
                     </section>
 
                     <!-- work item 2 -->
                     <section class="work-item">
-                        <img src="./assets/img/Orion_find-user.svg" alt="" class="work-item__icon">
-                        <h3 class="work-item__heading">Find best doctor</h3>
-                        <p class="work-item__desc">Search a doctor by education, qualifications or experience-contact
-                            for inquiry.</p>
-                        <a href="#!" class="work-item__more">Learn More</a>
+                        <div class="work-item__icon w-16 h-16 bg-gold-accent rounded-full flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-deep-blue" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3 class="work-item__heading">Xác nhận đơn hàng</h3>
+                        <p class="work-item__desc">Điền thông tin giao hàng và thanh toán. Chúng tôi sẽ xác nhận đơn hàng và thông báo thời gian giao hàng dự kiến.</p>
+                        <a href="#!" class="work-item__more">Tìm hiểu thêm</a>
                     </section>
 
                     <!-- work item 3 -->
                     <section class="work-item">
-                        <img src="./assets/img/Orion_first-aid-kit.svg" alt="" class="work-item__icon">
-                        <h3 class="work-item__heading">Get treatment</h3>
-                        <p class="work-item__desc">Search a doctor by education, qualifications or experience-contact
-                            for inquiry.</p>
-                        <a href="#!" class="work-item__more">Learn More</a>
+                        <div class="work-item__icon w-16 h-16 bg-gold-accent rounded-full flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-deep-blue" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="work-item__heading">Nhận hàng & thưởng thức</h3>
+                        <p class="work-item__desc">Nhận bánh trung thu tươi ngon tại nhà và thưởng thức hương vị đậm đà cùng gia đình trong dịp Tết Trung Thu.</p>
+                        <a href="#!" class="work-item__more">Tìm hiểu thêm</a>
                     </section>
                 </div>
             </div>
@@ -223,16 +221,15 @@
                     <!-- about left -->
                     <div class="about__media">
                         <figure class="about__img">
-                            <img src="./assets/img/hero-1.jpg" alt="" class="about__img--big">
-                            <img src="./assets/img/hero-2.jpg" alt="" class="about__img--small">
+                            <img src="./assets/img/image.png" alt="Bộ sưu tập bánh trung thu đa dạng" class="about__img--big">
+                            <img src="./assets/img/image copy.png" alt="Bộ trà và bánh trung thu truyền thống" class="about__img--small">
                         </figure>
                     </div>
                     <!-- about right -->
                     <section class="about-content">
-                        <h2 class="section-heading">Take back your smile with shine.</h2>
-                        <p class="section-desc">If you’re missing multiple teeth due to decay, injury, or the natural
-                            aging process, dentures might be the perfect solution.</p>
-                        <a href="#!" class="btn about-content__btn">Learn More</a>
+                        <h2 class="section-heading">Khám phá hương vị truyền thống đậm đà.</h2>
+                        <p class="section-desc">Với hơn 20 năm kinh nghiệm trong nghề làm bánh trung thu, chúng tôi cam kết mang đến những sản phẩm chất lượng cao với hương vị truyền thống đậm đà nhất.</p>
+                        <a href="#!" class="btn about-content__btn">Tìm hiểu thêm</a>
                     </section>
 
                 </div>
@@ -243,49 +240,49 @@
         <section class="team">
             <div class="container">
                 <div class="team-header">
-                    <h2 class="section-heading">Our virtual dentist</h2>
-                    <a href="#!" class="btn team__cta">Meet our dentist</a>
+                    <h2 class="section-heading">Gặp gỡ đội ngũ làm bánh</h2>
+                    <a href="#!" class="btn team__cta">Gặp gỡ thợ làm bánh</a>
                 </div>
 
                 <div class="team__list">
                     <!-- item 1 -->
                     <article class="team-item">
                         <div class="team-item__img-bg">
-                            <img src="./assets/img/doc1.png" alt="Dr. Essence Page" class="team-item__thumb">
+                            <img src="https://cafefcdn.com/2019/9/10/1-15680566992641900981142-15680795922761570031865-1568081542900962516503.jpg" alt="Nguyễn Thị Mai - Thợ làm bánh chính" class="team-item__thumb">
                         </div>
 
-                        <h3 class="team-item__name">Dr. Essence Page</h3>
-                        <p class="team-item__desc">DDS, California - Linda University</p>
+                        <h3 class="team-item__name">Nguyễn Thị Mai</h3>
+                        <p class="team-item__desc">Thợ làm bánh chính - 15 năm kinh nghiệm</p>
                     </article>
 
                     <!-- item 2 -->
                     <article class="team-item">
                         <div class="team-item__img-bg">
-                            <img src="./assets/img/doc2.png" alt="Dr. Essence Page" class="team-item__thumb">
+                            <img src="https://cdn.baohatinh.vn/images/5162842d560d63134ced34f3dde68d019fab6b7a309656f0b5611e64eec2cbaf8575b8171b3ed544a9f9b1fa4c08077a00ec0f0b6d44e1ab2ef69edf9bd61ad5e8ccd3f3402cb2883cc8ec8e1a7e6c0b2a95c4f692fa0a1a505cb0a18f5773c9/bht_brd_z5811602467238-1c177904645037a58a3745d03c19f340-1356.jpg" alt="Trần Văn Minh" class="team-item__thumb">
                         </div>
 
-                        <h3 class="team-item__name">Dr. Essence Page</h3>
-                        <p class="team-item__desc">DDS, California - Linda University</p>
+                        <h3 class="team-item__name">Trần Văn Minh</h3>
+                        <p class="team-item__desc">Chuyên gia nhân bánh - Chuyên về bánh nướng truyền thống</p>
                     </article>
 
                     <!-- item 3 -->
                     <article class="team-item">
                         <div class="team-item__img-bg">
-                            <img src="./assets/img/doc3.png" alt="Dr. Essence Page" class="team-item__thumb">
+                            <img src="https://cdn-images.vtv.vn/thumb_w/1200/66349b6076cb4dee98746cf1/2024/09/13/download-1724149891611-11153632264484801495498.jpg" alt="Phạm Văn Đức" class="team-item__thumb">
                         </div>
 
-                        <h3 class="team-item__name">Dr. Essence Page</h3>
-                        <p class="team-item__desc">DDS, California - Linda University</p>
+                        <h3 class="team-item__name">Lê Thị Hương</h3>
+                        <p class="team-item__desc">Chuyên gia bánh dẻo - Sáng tạo hương vị mới</p>
                     </article>
 
                     <!-- item 4 -->
                     <article class="team-item">
                         <div class="team-item__img-bg">
-                            <img src="./assets/img/doc4.png" alt="Dr. Essence Page" class="team-item__thumb">
+                            <img src="https://cdn-images.vtv.vn/thumb_w/1200/66349b6076cb4dee98746cf1/2024/09/13/download-1724149891611-11153632264484801495498.jpg" alt="Phạm Văn Đức" class="team-item__thumb">
                         </div>
 
-                        <h3 class="team-item__name">Dr. Essence Page</h3>
-                        <p class="team-item__desc">DDS, California - Linda University</p>
+                        <h3 class="team-item__name">Phạm Văn Đức</h3>
+                        <p class="team-item__desc">Chuyên gia đóng gói - Đảm bảo chất lượng sản phẩm</p>
                     </article>
                 </div>
 
@@ -314,22 +311,12 @@
         <section class="install">
             <div class="container">
                 <div class="install__inner">
-                    <!-- install left -->
-                    <figure>
-                        <img src="./assets/img/Rectangle.png" alt="" class="install__img">
-                    </figure>
-                    <!-- install right -->
+                    <!-- install content only -->
                     <section class="install__content">
-                        <h2 class="section-heading install__heading">Take back your smile with dentures</h2>
-                        <p class="install__desc">If you’re missing multiple teeth due to decay, injury, or the natural
-                            aging process, dentures might be the perfect solution.</p>
+                        <h2 class="section-heading install__heading">Đặt hàng bánh trung thu ngay hôm nay</h2>
+                        <p class="install__desc">Khám phá bộ sưu tập bánh trung thu đa dạng và đặt hàng dễ dàng. Chúng tôi giao hàng tận nơi với chất lượng tốt nhất.</p>
                         <div class="install__row">
-                            <a href="#!">
-                                <img src="./assets/img/Googleplay.svg" alt="" class="install__btn-img">
-                            </a>
-                            <a href="#!">
-                                <img src="./assets/img/Appstore.svg" alt="" class="install__btn-img">
-                            </a>
+                            <a href="#!" class="btn">Đặt hàng ngay</a>
                         </div>
                     </section>
                 </div>
@@ -342,8 +329,8 @@
                 <div class="blog__inner">
                     <!-- left blog -->
                     <section class="blog__content">
-                        <h2 class="section-heading blog__heading">Read Latest News & Events.</h2>
-                        <a href="#!" class="blog__more">Read All Blog</a>
+                        <h2 class="section-heading blog__heading">Mẹo vặt & Kiến thức về bánh trung thu.</h2>
+                        <a href="#!" class="blog__more">Đọc tất cả bài viết</a>
 
                         <div class="control blog__control">
                             <!-- previous -->
@@ -369,17 +356,14 @@
                         <!-- item 1 -->
                         <article class="blog-item">
                             <figure class="blog-item__wrap">
-                                <img src="./assets/img/vac1.jpg" alt="Key Considerations for Regulatory
-                                Compliant." class="blog-item__thumb">
+                                <img src="https://cdnv2.tgdd.vn/bhx-static/bhx/News/Images/2019/07/28/1182281/image3_202508072318201859.jpg" alt="Cách bảo quản bánh trung thu" class="blog-item__thumb">" alt="Cách bảo quản bánh trung thu" class="blog-item__thumb">
                             </figure>
                             <section class="blog-item__body">
                                 <h3>
-                                    <a href="#!" class="blog-item__heading">Key Considerations for Regulatory
-                                        Compliant.</a>
+                                    <a href="#!" class="blog-item__heading">Cách bảo quản bánh trung thu đúng cách</a>
                                 </h3>
-                                <p class="blog-item__desc">It’s easy to think about medical care from a narrow
-                                    perspective. You go to the hospital.</p>
-                                <a href="#!" class="blog-item__more">Learn More</a>
+                                <p class="blog-item__desc">Hướng dẫn chi tiết cách bảo quản bánh trung thu để giữ được hương vị thơm ngon và độ tươi ngon lâu nhất.</p>
+                                <a href="#!" class="blog-item__more">Tìm hiểu thêm</a>
                             </section>
                         </article>
 
@@ -387,16 +371,14 @@
                         <!-- item 2 -->
                         <article class="blog-item">
                             <figure class="blog-item__wrap">
-                                <img src="./assets/img/vac2.jpg" alt="Key Considerations for Regulatory
-                                Compliant." class="blog-item__thumb">
+                                <img src="https://statics.vinpearl.com/Nguyen-lieu-lam-banh-trung-thu-2_1630768755.jpg" alt="Lịch sử bánh trung thu Việt Nam" class="blog-item__thumb">
                             </figure>
                             <section class="blog-item__body">
                                 <h3>
-                                    <a href="#!" class="blog-item__heading">What Is Population Health Management?</a>
+                                    <a href="#!" class="blog-item__heading">Lịch sử và ý nghĩa bánh trung thu Việt Nam</a>
                                 </h3>
-                                <p class="blog-item__desc">It’s easy to think about medical care from a narrow
-                                    perspective. You go to the hospital.</p>
-                                <a href="#!" class="blog-item__more">Learn More</a>
+                                <p class="blog-item__desc">Khám phá nguồn gốc, lịch sử phát triển và ý nghĩa sâu sắc của bánh trung thu trong văn hóa Việt Nam.</p>
+                                <a href="#!" class="blog-item__more">Tìm hiểu thêm</a>
                             </section>
                         </article>
                     </div>
@@ -408,10 +390,9 @@
         <section class="appointment">
             <div class="container">
                 <div class="appointment__inner">
-                    <h2 class="section-heading appointment__heading">Always welcoming new patients</h2>
-                    <p class="section-desc appointment__desc">Take control of your dental health and get the
-                        personalized care you deserve. Call (541) 772-8846 to schedule</p>
-                    <a href="#!" class="btn appointment__btn">Appointment</a>
+                    <h2 class="section-heading appointment__heading">Ready to relax?</h2>
+                    <p class="section-desc appointment__desc">Begin your wellness journey and experience the ultimate spa treatment you deserve. Call (555) 888-9999 to book</p>
+                    <a href="#!" class="btn appointment__btn">Book Now</a>
                 </div>
             </div>
         </section>
@@ -425,56 +406,55 @@
                 <!-- column 1 -->
                 <div class="footer__column">
                     <!-- logo -->
-                    <a href="./"><img src="./assets/img/logo.svg" alt="shine smile" class="logo"></a>
-                    <p class="footer__desc">Exceptional dental care for all ages. Your great smile begins with a great
-                        dentist.</p>
+                    <a href="./"><img src="./assets/img/logo.svg" alt="Mooncake Delights" class="logo"></a>
+                    <p class="footer__desc">Chuyên sản xuất và cung cấp bánh trung thu truyền thống chất lượng cao. Chúng tôi cam kết mang đến hương vị đậm đà và tình yêu trong từng chiếc bánh.</p>
 
                 </div>
                 <!-- column 2 -->
                 <div class="footer__column">
-                    <h3 class="footer__heading">Support</h3>
+                    <h3 class="footer__heading">Sản phẩm</h3>
                     <ul class="footer__list">
                         <li class="footer__item">
-                            <a href="#!" class="footer__link">Help center</a>
+                            <a href="#!" class="footer__link">Bánh nướng truyền thống</a>
                         </li>
                         <li class="footer__item">
-                            <a href="#!" class="footer__link">Account information</a>
+                            <a href="#!" class="footer__link">Bánh dẻo hiện đại</a>
                         </li>
                         <li class="footer__item">
-                            <a href="#!" class="footer__link">About</a>
+                            <a href="#!" class="footer__link">Hộp quà cao cấp</a>
                         </li>
                         <li class="footer__item">
-                            <a href="#!" class="footer__link">Contact us</a>
+                            <a href="#!" class="footer__link">Bánh trung thu đặc biệt</a>
                         </li>
                     </ul>
-                    <h3 class="footer__heading">Support</h3>
+                    <h3 class="footer__heading">Dịch vụ</h3>
                     <ul class="footer__list">
                         <li class="footer__item">
-                            <a href="#!" class="footer__link">Help center</a>
+                            <a href="#!" class="footer__link">Giao hàng tận nơi</a>
                         </li>
                         <li class="footer__item">
-                            <a href="#!" class="footer__link">Account information</a>
+                            <a href="#!" class="footer__link">Đóng gói quà tặng</a>
                         </li>
 
                     </ul>
                 </div>
                 <!-- column 3 -->
                 <div class="footer__column">
-                    <h3 class="footer__heading">Support</h3>
+                    <h3 class="footer__heading">Liên hệ</h3>
                     <ul class="footer__list">
                         <li class="footer__item">
-                            <a href="#!" class="footer__link">Help center</a>
+                            <a href="#!" class="footer__link">Hotline: (0123) 456-789</a>
                         </li>
                         <li class="footer__item">
-                            <a href="#!" class="footer__link">Account information</a>
+                            <a href="#!" class="footer__link">Email: info@mooncakedelights.com</a>
                         </li>
 
                     </ul>
 
-                    <h3 class="footer__heading">Support</h3>
+                    <h3 class="footer__heading">Địa chỉ</h3>
                     <ul class="footer__list">
                         <li class="footer__item">
-                            <a href="#!" class="footer__link">Help center</a>
+                            <a href="#!" class="footer__link">123 Đường ABC, Quận 1, TP.HCM</a>
                         </li>
                     </ul>
                 </div>
@@ -509,19 +489,19 @@
 
                     </div>
 
-                    <h3 class="footer__heading">Subscribe</h3>
-                    <p class="footer__desc">Subscribe our newsletter for the latest update of Dental care</p>
+                    <h3 class="footer__heading">Đăng ký nhận tin</h3>
+                    <p class="footer__desc">Đăng ký nhận tin tức mới nhất về sản phẩm bánh trung thu và ưu đãi đặc biệt</p>
 
                     <form class="footer-form" action="">
-                        <input type="email" class="footer-form__input" placeholder="Enter your email...">
-                        <button class="footer-form__submit">Subscribe</button>
+                        <input type="email" class="footer-form__input" placeholder="Nhập email của bạn...">
+                        <button class="footer-form__submit">Đăng ký</button>
                     </form>
                 </div>
             </div>
 
             <!-- copyright -->
             <div class="footer__copyright">
-                <p class="footer__copyright-text">2021 GDN. Copyright and All rights reserved.</p>
+                <p class="footer__copyright-text">2024 Mooncake Delights. Tất cả quyền được bảo lưu.</p>
             </div>
         </div>
     </section>
